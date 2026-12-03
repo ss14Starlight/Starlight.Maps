@@ -25,6 +25,11 @@
         "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/cork/map.json"
     },
     {
+        "mapId": "downpour",
+        "displayName": "Downpour Station",
+        "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/downpour/map.json"
+    },
+    {
         "mapId": "elkridge",
         "displayName": "Elkridge Depot",
         "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/elkridge/map.json"
@@ -33,6 +38,11 @@
         "mapId": "fland",
         "displayName": "Fland Installation",
         "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/fland/map.json"
+    },
+    {
+        "mapId": "flotilla",
+        "displayName": "Flotilla Spaceport",
+        "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/flotilla/map.json"
     },
     {
         "mapId": "hotel",
@@ -100,6 +110,11 @@
         "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/reach/map.json"
     },
     {
+        "mapId": "refinery",
+        "displayName": "Refinery Starport",
+        "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/refinery/map.json"
+    },
+    {
         "mapId": "saltern",
         "displayName": "Saltern",
         "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/saltern/map.json"
@@ -108,6 +123,11 @@
         "mapId": "sepultum",
         "displayName": "Sepultum Station",
         "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/sepultum/map.json"
+    },
+    {
+        "mapId": "serpentcrest",
+        "displayName": "Serpentcrest",
+        "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/serpentcrest/map.json"
     },
     {
         "mapId": "silica",

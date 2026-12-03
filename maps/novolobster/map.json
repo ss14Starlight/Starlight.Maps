@@ -29,29 +29,105 @@
     "parallaxLayers": [
         {
             "scale": {
-                "x": 1,
-                "y": 1
+                "x": 0.1,
+                "y": 0.1
             },
             "offset": {
-                "x": 0,
-                "y": 0
+                "x": 0.0,
+                "y": 0.0
             },
             "static": false,
+            "minScale": null,
+            "source": {
+                "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/moodysky/moody_land.png",
+                "extent": {
+                    "a": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "b": {
+                        "x": 10000.0,
+                        "y": 10000.0
+                    }
+                }
+            },
             "layers": [
                 {
-                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/Textures/_Starlight/Parallaxes/moody_land_0.95x0.95.png",
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/moodysky/moody_land.png",
                     "composition": "source-over",
                     "parallaxScale": {
-                        "x": 0.01999998,
-                        "y": 0.01999998
+                        "x": 0.1,
+                        "y": 0.1
                     }
-                },
+                }
+            ]
+        },
+        {
+            "scale": {
+                "x": 0.1,
+                "y": 0.1
+            },
+            "offset": {
+                "x": -224.0,
+                "y": -574.0
+            },
+            "static": false,
+            "minScale": null,
+            "source": {
+                "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/moodysky/moody_city.png",
+                "extent": {
+                    "a": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "b": {
+                        "x": 2048.0,
+                        "y": 2048.0
+                    }
+                }
+            },
+            "layers": [
                 {
-                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/Textures/_Starlight/Parallaxes/dark_noise_2x2.png",
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/moodysky/moody_city.png",
                     "composition": "source-over",
                     "parallaxScale": {
-                        "x": 0.050000012,
-                        "y": 0.050000012
+                        "x": 0.1,
+                        "y": 0.1
+                    }
+                }
+            ]
+        },
+        {
+            "scale": {
+                "x": 0.1,
+                "y": 0.1
+            },
+            "offset": {
+                "x": 0.0,
+                "y": 0.0
+            },
+            "static": false,
+            "minScale": null,
+            "source": {
+                "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/moodysky/dark_noise.png",
+                "extent": {
+                    "a": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "b": {
+                        "x": 10000.0,
+                        "y": 10000.0
+                    }
+                }
+            },
+            "layers": [
+                {
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/moodysky/dark_noise.png",
+                    "composition": "source-atop",
+                    "parallaxScale": {
+                        "x": 0.25,
+                        "y": 0.25
                     }
                 }
             ]

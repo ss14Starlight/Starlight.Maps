@@ -31,8 +31,8 @@
             "tiled": true,
             "tileSize": 256,
             "offset": {
-                "x": -9135.111,
-                "y": -16750.668
+                "x": -3900,
+                "y": -1768
             },
             "extent": {
                 "a": {
@@ -52,7 +52,7 @@
             "tiled": true,
             "tileSize": 256,
             "offset": {
-                "x": 319823.5,
+                "x": 2400,
                 "y": -465
             },
             "extent": {
@@ -92,29 +92,43 @@
     "parallaxLayers": [
         {
             "scale": {
-                "x": 1,
-                "y": 1
+                "x": 0.1,
+                "y": 0.1
             },
             "offset": {
-                "x": 0,
-                "y": 0
+                "x": 0.0,
+                "y": 0.0
             },
-            "static": false,
+            "static": true,
+            "minScale": null,
+            "source": {
+                "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/water/shoreline_water-base.png",
+                "extent": {
+                    "a": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "b": {
+                        "x": 10000.0,
+                        "y": 10000.0
+                    }
+                }
+            },
             "layers": [
                 {
-                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/Textures/_Starlight/Parallaxes/shoreline_water.png",
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/water/shoreline_water-base.png",
                     "composition": "source-over",
                     "parallaxScale": {
-                        "x": 0.5,
-                        "y": 0.5
+                        "x": 0.05,
+                        "y": 0.05
                     }
                 },
                 {
-                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/Textures/_Starlight/Parallaxes/shoreline_water.png",
-                    "composition": "source-over",
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/water/shoreline_water.png",
+                    "composition": "source-atop",
                     "parallaxScale": {
-                        "x": 0.5,
-                        "y": 0.5
+                        "x": 0.05,
+                        "y": 0.05
                     }
                 }
             ]

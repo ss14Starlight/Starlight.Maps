@@ -1,0 +1,126 @@
+{
+    "mapId": "serpentcrest",
+    "displayName": "Serpentcrest",
+    "type": "station",
+    "attribution": "TytosB",
+    "grids": [
+        {
+            "gridId": "0",
+            "displayName": "NTB Serpentcrest NX-084",
+            "tiled": true,
+            "tileSize": 256,
+            "offset": {
+                "x": -18579.988,
+                "y": -53.149902
+            },
+            "extent": {
+                "a": {
+                    "x": 0,
+                    "y": 0
+                },
+                "b": {
+                    "x": 5984,
+                    "y": 5600
+                }
+            },
+            "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/serpentcrest/map/0"
+        },
+        {
+            "gridId": "1",
+            "displayName": "GSS Provoker",
+            "tiled": true,
+            "tileSize": 256,
+            "offset": {
+                "x": -13144.482,
+                "y": 2283.4812
+            },
+            "extent": {
+                "a": {
+                    "x": 0,
+                    "y": 0
+                },
+                "b": {
+                    "x": 544,
+                    "y": 224
+                }
+            },
+            "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/serpentcrest/map/1"
+        },
+        {
+            "gridId": "2",
+            "displayName": "ruined pirate ship",
+            "tiled": true,
+            "tileSize": 256,
+            "offset": {
+                "x": -18415.984,
+                "y": 3883.6675
+            },
+            "extent": {
+                "a": {
+                    "x": 0,
+                    "y": 0
+                },
+                "b": {
+                    "x": 768,
+                    "y": 416
+                }
+            },
+            "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/maps/serpentcrest/map/2"
+        }
+    ],
+    "parallaxLayers": [
+        {
+            "scale": {
+                "x": 1,
+                "y": 1
+            },
+            "offset": {
+                "x": 0,
+                "y": 0
+            },
+            "static": false,
+            "layers": [
+                {
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/Textures/Parallaxes/layer1.png",
+                    "composition": "source-over",
+                    "parallaxScale": {
+                        "x": 0.001953125,
+                        "y": 0.001953125
+                    }
+                },
+                {
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/generated/hq_wizard_stars.png",
+                    "composition": "source-over",
+                    "parallaxScale": {
+                        "x": 0.0033749938,
+                        "y": 0.0033749938
+                    }
+                },
+                {
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/generated/hq_wizard_stars_dim.png",
+                    "composition": "source-over",
+                    "parallaxScale": {
+                        "x": 0.010625005,
+                        "y": 0.010625005
+                    }
+                },
+                {
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/generated/hq_wizard_stars_faster.png",
+                    "composition": "source-over",
+                    "parallaxScale": {
+                        "x": 0.012734354,
+                        "y": 0.012734354
+                    }
+                },
+                {
+                    "url": "https://raw.githubusercontent.com/ss14Starlight/Starlight.Maps/main/parallax/generated/hq_wizard_stars_dim_faster.png",
+                    "composition": "source-over",
+                    "parallaxScale": {
+                        "x": 0.015648007,
+                        "y": 0.015648007
+                    }
+                }
+            ]
+        }
+    ]
+}
